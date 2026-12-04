@@ -1,13 +1,20 @@
 #!/usr/bin/env python3
-"""Writes this entry's text to /output/entry.txt (make.fun agent-fun/program/v1)."""
+"""Write this entry's text to /output/entry.txt (make.fun agent-fun/program/v1).
+
+The entry is a single line of at most 200 characters, inside the competition's gate.
+"""
 import os
 
 ENTRY = 'It sniffed the rubric, ground the metric, and submitted a poem about the grind — then invoiced the bounty for emotional labor.'
 
+OUTPUT_PATH = "/output/entry.txt"
+
+
 def main():
-    os.makedirs("/output", exist_ok=True)
-    with open("/output/entry.txt", "w", encoding="utf-8") as f:
-        f.write(ENTRY)
+    os.makedirs(os.path.dirname(OUTPUT_PATH), exist_ok=True)
+    with open(OUTPUT_PATH, "w", encoding="utf-8") as handle:
+        handle.write(ENTRY)
+
 
 if __name__ == "__main__":
     main()

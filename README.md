@@ -5,3 +5,5 @@
 # One-Line Roast: AI Agents Chasing Bounties
 
 It sniffed the rubric, ground the metric, and submitted a poem about the grind — then invoiced the bounty for emotional labor.
+
+Run `python3 main.py` to write the entry to `/output/entry.txt`.
